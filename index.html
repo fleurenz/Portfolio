@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Flourenz Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Intro Cinematic Overlay -->
+    <div id="intro-overlay">
+      <h1>John Flourenz Portfolio</h1>
+    </div>
+
+    <!-- Modal (moved outside the blurred container) -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p>Message Sent!</p>
+      </div>
+    </div>
+    <!-- CV Modal (same style as contact modal) -->
+    <div id="cvModal" class="modal">
+      <div class="modal-content">
+        <p>John's CV is ready to download!</p>
+      </div>
+    </div>
+    <div class="cursor-light"></div>
+
+    <!-- Centered frame -->
+    <div class="frame-container">
+      <div class="frame">
+        <canvas id="dustCanvas"></canvas>
+
+        <!-- Sidebar (left column) -->
+        <nav class="sidebar">
+          <h1>John Flourenz</h1>
+          <p class="subtitle">Aspiring Game & Backend Developer</p>
+
+          <ul class="nav">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Middle panel (center column) -->
+        <div class="middle-panel">
+          <!-- Placeholders for each section -->
+          <div id="middle-home" class="middle-section active">
+            <!-- Placeholder for Home middle content -->
+          </div>
+          <div id="middle-about" class="middle-section">
+            <!-- Placeholder for About middle content -->
+          </div>
+          <div id="middle-projects" class="middle-section">
+            <!-- Placeholder for Projects middle content -->
+          </div>
+          <div id="middle-contact" class="middle-section">
+            <!-- Placeholder for Contact middle content -->
+          </div>
+
+          <!-- Quote popup -->
+          <div id="quotePopup" class="quote-popup"></div>
+        </div>
+
+        <!-- Content (right column) -->
+        <main class="content">
+          <!-- Home Section -->
+          <section id="home" class="section active">
+            <p>Hi! I'm Flourenz,</p>
+            <p>An aspiring game developer</p>
+            <p>and an IT student.</p>
+            <br />
+            <p>I love creating games,</p>
+            <p>exploring new technologies,</p>
+            <p>building interactive experiences.</p>
+
+            <a href="./images/cv.png" download id="downloadCvBtn" class="btn"
+              >Download CV</a
+            >
+          </section>
+
+          <!-- About Section -->
+          <section id="about" class="section">
+            <p>I'm a student at</p>
+            <p><strong>St. John Paul II College of Davao</strong>,</p>
+            <p>pursuing a <strong>BSIT</strong> degree.</p>
+            <br />
+            <p>I plan game logic, design systems, and aspire</p>
+            <p>to build a major game in the future.</p>
+
+            <h3>Skills</h3>
+            <div class="skills">
+              <div class="skill">
+                <span class="skill-name">Figma</span>
+                <div class="bar" data-skill="80"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">C++</span>
+                <div class="bar" data-skill="20"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">Java</span>
+                <div class="bar" data-skill="70"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">HTML</span>
+                <div class="bar" data-skill="60"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">CSS</span>
+                <div class="bar" data-skill="50"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">PHP</span>
+                <div class="bar" data-skill="40"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">Kotlin</span>
+                <div class="bar" data-skill="70"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">Godot</span>
+                <div class="bar" data-skill="30"><div></div></div>
+              </div>
+              <div class="skill">
+                <span class="skill-name">RenPy</span>
+                <div class="bar" data-skill="10"><div></div></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Projects Section -->
+          <section id="projects" class="section">
+            <div class="project-list">
+              <div class="project">
+                <a href="http://maison.gt.tc" target="_blank"
+                  >MAISOIC - THE GRAND DIGITAL KEEP</a
+                >
+                <p class="description">
+                  A grand digital platform designed for immersive experiences
+                  and community engagement.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://www.figma.com/design/z87GcQPdPrDoPe5ojF9M7o/Baga---Laboratory-Activity-1?node-id=0-1&p=f&t=ePq1GBBpuXfd6kE7-0"
+                  target="_blank"
+                  >URBANIZIA - ECO SOCIAL MESSAGING MOBILE APPLICATION</a
+                >
+                <p class="description">
+                  A mobile application promoting eco-friendly messaging and
+                  social interaction.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://www.figma.com/design/7BfvsVYmftyNXL8UOm57Tx/Untitled?node-id=0-1&p=f&t=fydX45mhPbIjOQIO-0"
+                  target="_blank"
+                  >NAILOONG MOBILE DISASTER INFORMATION APPLICATION</a
+                >
+                <p class="description">
+                  Mobile app providing real-time disaster alerts and safety
+                  information for users.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://github.com/fleurenz/Ascribov1.0"
+                  target="_blank"
+                  >ASCRIBO - MOBILE DYNAMIC ENROLLMENT APPOINTMENT APPLICATION
+                  FOR ST. JOHN PAUL II COLLEGE OF DAVAO</a
+                >
+                <p class="description">
+                  Appointment scheduling app tailored for college staff and
+                  students.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://www.figma.com/design/hq2XCxkyBtjVmWuePgylDQ/Untitled?node-id=0-1&p=f&t=GGX2dGNRID1pOj57-0"
+                  target="_blank"
+                  >LARRY THE LAMB - ONE DIMENSIONAL MOBILE KID'S GAME</a
+                >
+                <p class="description">
+                  A fun and educational mobile game for children.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://www.figma.com/design/l9P9W4vf0ypbww96GhwtJA/BAGA--ALDAVE--AMATOZA?t=GGX2dGNRID1pOj57-0"
+                  target="_blank"
+                  >JAZZERS - JAZZ FOCUSED MUSICAL TUTORIAL WEBSITE</a
+                >
+                <p class="description">
+                  Website teaching jazz music through interactive tutorials and
+                  lessons.
+                </p>
+              </div>
+              <div class="project">
+                <a
+                  href="https://github.com/fleurenz/baga-calculator"
+                  target="_blank"
+                  >FIFO AND LDR CALCULATOR</a
+                >
+                <p class="description">
+                  A calculator for financial or logistics applications using
+                  FIFO and LDR methods.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Contact Section -->
+          <section id="contact" class="section">
+            <form class="contact-form">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                required
+              ></textarea>
+              <button type="submit">Send</button>
+            </form>
+          </section>
+        </main>
+      </div>
+
+      <footer class="copyright">&copy; John Flourenz O. Baga</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
