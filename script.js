@@ -125,15 +125,6 @@ function randomSphereVector(radius) {
   };
 }
 
-// Initialize particles
-for (let i = 0; i < particleCount; i++) {
-  const pos = randomSphereVector(sphereRadius);
-  const vx = (Math.random() - 0.5) * 1.2;
-  const vy = (Math.random() - 0.5) * 1.2;
-  const vz = (Math.random() - 0.5) * 1.2;
-  particles.push({ ...pos, vx, vy, vz });
-}
-
 // Stars are initialized dynamically in resizeCanvas()/initStars()
 
 // Mouse & touch tracking
